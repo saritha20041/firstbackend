@@ -1,0 +1,17 @@
+{
+  "name": "todoproject",
+  "version": "1.0.0",
+  "description": "this is my first backend project",
+  "main": "index.js",
+  "type":"module",
+  "scripts": {
+   "start":"node index.js"
+  },
+  "keywords": [
+    "git",
+    "github",
+    "backend"
+  ],
+  "author": "Saritha",
+  "license": "ISC"
+}
